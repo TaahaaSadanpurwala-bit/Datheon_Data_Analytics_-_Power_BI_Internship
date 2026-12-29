@@ -28,12 +28,6 @@ A customer segmentation project built on the **Superstore Sales** dataset as par
 
 ---
 
-## Visualization Preview
-
-![Customer Value Segments: Share of Sales vs. Share of Customers](rfm_segment_shares.png)
-
----
-
 ## Repository Contents
 
 ```text
@@ -42,7 +36,7 @@ A customer segmentation project built on the **Superstore Sales** dataset as par
 ├── rfm_segment_shares.png     # Paired horizontal bar chart (% Sales vs. % Customers)
 └── README.md                  # Project documentation
 
-Tools Used
+## Tools Used
 Python (pandas, numpy, matplotlib)
 
 Jupyter Notebook
