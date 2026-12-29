@@ -13,13 +13,6 @@ An interactive Power BI report built for the Superstore retail dataset following
 
 ---
 
-## Dashboard Preview
-
-![Executive Sales & Profit Overview](dashboards/page1_executive_overview.png)
-![Product & Discount Profitability](dashboards/page2_product_profitability.png)
-
----
-
 ## Key Findings
 
 * **Headline Totals (2015–2018):** **$2.30M** Total Sales, **$286.40K** Total Profit, **12.47%** Profit Margin, and **5,009** orders.
