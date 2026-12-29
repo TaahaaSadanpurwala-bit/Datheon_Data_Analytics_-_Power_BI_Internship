@@ -33,17 +33,3 @@ An interactive Power BI report built for the Superstore retail dataset following
 ### Page 2: Product & Discount Profitability
 * **Profitability Matrix:** Drill-down across `Category` → `Sub-Category` → `Product Name` with conditional formatting for losses and margins.
 * **Discount vs. Margin Scatter Plot:** Plots average discount against profit margin (sized by sales, colored by category) with `0%` break-even and `20%` discount reference lines.
-
----
-
-## Repository Structure
-
-```text
-├── dashboards/
-│   ├── superstore_dashboard.pbix
-│   ├── superstore_dashboard_report.pdf
-│   ├── page1_executive_overview.png
-│   └── page2_product_profitability.png
-├── notebooks/
-│   └── Exploratory Data Analysis (EDA) on Superstore Retail Sales.ipynb
-└── README.md
