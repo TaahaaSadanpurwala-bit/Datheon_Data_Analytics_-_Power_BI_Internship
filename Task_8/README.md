@@ -28,14 +28,6 @@ A customer segmentation project built on the **Superstore Sales** dataset as par
 
 ---
 
-## Repository Contents
-
-```text
-├── rfm.ipynb                  # End-to-end RFM analysis notebook
-├── rfm_segments.csv           # Scored customer list (793 customers + segments)
-├── rfm_segment_shares.png     # Paired horizontal bar chart (% Sales vs. % Customers)
-└── README.md                  # Project documentation
-
 ## Tools Used
 Python (pandas, numpy, matplotlib)
 
@@ -47,3 +39,14 @@ Place superstore_sales.csv in the same folder as rfm.ipynb.
 Open rfm.ipynb in Jupyter Notebook or VS Code and run all cells top to bottom.
 
 Outputs (rfm_segments.csv and rfm_segment_shares.png) will be generated automatically in the working directory.
+
+---
+
+## Repository Contents
+
+```text
+├── rfm.ipynb                  # End-to-end RFM analysis notebook
+├── rfm_segments.csv           # Scored customer list (793 customers + segments)
+├── rfm_segment_shares.png     # Paired horizontal bar chart (% Sales vs. % Customers)
+└── README.md                  # Project documentation
+
